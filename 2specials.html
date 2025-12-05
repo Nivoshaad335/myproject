@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<head>
+  <title>Specials - Delicious Dining</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdfdfd;
+      color: #333;
+      margin: 0;
+    }
+    header {
+      background: #c763f3;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .specials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .special {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .special:hover {
+      transform: translateY(-5px);
+    }
+    .special img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .special-info {
+      padding: 15px;
+    }
+    .special-info h3 {
+      color: #ff5722;
+      margin-bottom: 10px;
+    }
+    .special-info p {
+      font-size: 14px;
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #ccc;
+      margin-top: 40px;
+    }
+    #biryani-gallery {
+      padding: 60px 0;
+    }
+    #biryani-gallery h2 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #ff5722;
+      font-weight: bold;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+      justify-items: stretch; 
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Today's Specials</h1>
+    <p>Exquisite flavors, specially curated for you.</p>
+  </header>
+
+  <!-- Specials Section -->
+  <section>
+    <div class="specials-grid">
+      <div class="special">
+        <img src="https://cdn.pixabay.com/photo/2024/02/10/00/53/biryani-8563961_1280.jpg" alt="Biryani">
+        <div class="special-info">
+          <h3>Hyderabadi Biryani</h3>
+          <p>Fragrant basmati rice and spicy marinated meat, slow-cooked to perfection.</p>
+        </div>
+      </div>
+
+      <div class="special">
+        <img src="https://images.pexels.com/photos/887850/pexels-photo-887850.jpeg" alt="Pasta">
+        <div class="special-info">
+          <h3>Truffle Alfredo Pasta</h3>
+          <p>Creamy pasta topped with truffle oil and shaved parmesan. Rich and indulgent.</p>
+        </div>
+      </div>
+
+      <div class="special">
+        <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" alt="Sushi">
+        <div class="special-info">
+          <h3>Sushi Platter</h3>
+          <p>Assorted sushi rolls made fresh with premium seafood and vegetables.</p>
+        </div>
+      </div>
+
+      <div class="special">
+        <img src="https://images.pexels.com/photos/1152237/pexels-photo-1152237.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Salad">
+        <div class="special-info">
+          <h3>Mediterranean Salad</h3>
+          <p>A refreshing mix of greens, feta cheese, olives, and zesty vinaigrette.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Biryani Gallery Section -->
+  <section id="biryani-gallery">
+    <h2>Different Types of Biryani</h2>
+    <div class="gallery-grid">
+      <img src="https://cdn.pixabay.com/photo/2023/10/19/11/18/biryani-8326234_1280.jpg" alt="Biryani Type 1">
+      <img src="https://cdn.pixabay.com/photo/2022/02/12/15/00/biryani-7009109_1280.jpg" alt="Biryani Type 2">
+      <img src="https://images.pexels.com/photos/17649369/pexels-photo-17649369/free-photo-of-meat-with-rice.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Biryani Type 3">
+      <img src="https://cdn.pixabay.com/photo/2022/03/02/12/40/dish-7043065_1280.jpg" alt="Biryani Type 4">
+      <img src="https://cdn.pixabay.com/photo/2022/02/12/15/00/biryani-7009110_1280.jpg" alt="Biryani Type 5">
+      <img src="https://img.freepik.com/free-photo/grilled-shrimp-salad_181624-959.jpg?t=st=1745047873~exp=1745051473~hmac=a9e178a151e468a37dcad28987831886f8bbff9b2e07215ab9dcff2748c36650&w=740" alt="Biryani Type 6">
+      <img src="https://cdn.pixabay.com/photo/2021/01/22/19/48/grilled-5940974_1280.jpg" alt="Biryani Type 7">
+      <img src="https://cdn.pixabay.com/photo/2021/01/10/04/38/rice-5904095_1280.jpg" alt="Biryani Type 8">
+      <img src="https://cdn.pixabay.com/photo/2024/01/18/17/20/ai-generated-8517258_1280.jpg">
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2025 Delicious Dining | Crafted with passion</p>
+  </footer>
+
+</body>
+</html>
